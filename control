@@ -1,0 +1,9 @@
+Package: com.user.nolowbatteryalert
+Name: NoLowBatteryAlert
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Hides the low battery alert popup (10% / 20%)
+Maintainer: you
+Author: you
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
